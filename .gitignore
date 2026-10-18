@@ -1,0 +1,6 @@
+# çalışma anı durumu — kişisel kullanım verisi, repoya girmez
+state.json
+state.json.tmp
+__pycache__/
+*.pyc
+*.log

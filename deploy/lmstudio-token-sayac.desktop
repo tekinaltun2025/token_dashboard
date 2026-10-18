@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=LM Studio Token Sayacı
+Comment=Model bazlı canlı token kullanım göstergesi
+Exec=xdg-open http://127.0.0.1:8790/
+Icon=application-x-executable
+Terminal=false
+Categories=Development;Utility;
