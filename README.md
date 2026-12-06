@@ -67,3 +67,10 @@ state.json (gitignored)           # kalıcı sayaç durumu — çalışma anınd
 ## Doğrulama
 
 Geriye dönük sayım, loglardan bağımsız grep sayımıyla birebir eşleşecek şekilde doğrulanmıştır (14–18 Ekim arası: 559K+ üretilen token, gün ve model kırılımı dahil).
+
+## ⭐ Projeyi destekle
+
+Bu proje işinize yaradıysa, verdiğiniz **yıldız** başkalarının da onu bulmasını sağlar. Tek tık sürer ve bu projeyi sürdürmeye değip değmediğine dair aldığım en net sinyal budur.
+
+[![GitHub stars](https://img.shields.io/github/stars/tekinaltun2025/token_dashboard?style=social)](https://github.com/tekinaltun2025/token_dashboard/stargazers)
+
